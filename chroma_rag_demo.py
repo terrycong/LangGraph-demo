@@ -20,22 +20,41 @@ import tempfile
 
 def create_sample_documents():
     """Create sample documents to demonstrate the RAG system."""
-    documents =  [
-    "Mia, a part-time baker in a coastal town, had run her small bakery for five quiet years.",
-    "Her shop, ‘Seaside Crust,’ was loved by locals for its buttery croissants and lemon tarts.",
-    "The trouble began when a large chain bakery opened across the street, offering lower prices.",
-    "Within weeks, Mia’s regular customers started drifting away, and her sales dropped sharply.",
-    "She stayed up late each night, worrying she’d have to close the shop she’d worked so hard for.",
-    "One morning, Mia noticed tourists struggling to find fresh, local snacks for beach picnics.",
-    "Instead of competing on price, she decided to create a ‘Beach Picnic Box’ unique to her bakery.",
-    "The boxes included her signature pastries, local honey, and gluten-free options for travelers.",
-    "She hand-delivered samples to nearby hotels and put up colorful signs by the town’s boardwalk.",
-    "At first, only a few tourists tried the boxes—but word spread fast about their fresh, local taste.",
-    "A travel blogger visited the shop and featured the picnic boxes in a viral coastal travel post.",
-    "Soon, Mia’s bakery was busier than ever, with tourists and locals lining up for the picnic boxes.",
-    "The chain bakery, lacking unique local offerings, failed to attract the same loyal crowd.",
-    "Mia learned that success wasn’t about matching competitors, but leaning into what made her shop special.",
-    "Years later, ‘Seaside Crust’ remained a staple of the town, known for its beloved picnic boxes."
+    documents = [
+    "HSBC and Mistral AI announce a strategic partnership to accelerate generative AI adoption across the global bank",
+    "Partnership announcement date: 01 December 2025",
+    "Partnership nature: Multi-year collaboration with access to Mistral AI’s commercial models (including future developments)",
+    "Collaboration focus: Joint development of generative AI solutions by HSBC and Mistral’s applied AI, science, and engineering teams",
+    "Core collaboration approach: Combine HSBC’s internal technology capabilities with Mistral AI’s expertise in foundational model development",
+    "Key deployment method: Self-hosted AI models operating on HSBC’s internal technology systems",
+    "HSBC’s AI strategy context: Continually assesses a wide range of large language models (LLMs) as part of its technology strategy",
+    "Immediate AI application areas for internal tools:",
+    "  - Business task support: Enables client-facing teams to deliver tailored communications quickly, marketing teams to launch hyper-personalised campaigns, and procurement teams to identify risks and savings opportunities",
+    "  - Financial analysis enhancement: Improves analysis of complex, document-heavy client lending or financing processes",
+    "  - Multilingual services: Provides translation and validation of information in multiple languages to support customer interactions",
+    "  - Faster innovation cycles: Helps teams prototype, validate, and launch new processes/features more rapidly",
+    "Long-term focus areas (future customer-facing innovations):",
+    "  - Improvements to credit and lending processes",
+    "  - Enhancement of customer onboarding",
+    "  - Strengthened fraud and anti-money laundering checks",
+    "Partnership core goals: Increase business efficiencies, save employees time, and better serve millions of global customers",
+    "Shared commitment: Responsible use of AI, adhering to highest standards of AI transparency, data privacy, and technology development",
+    "Quotes from key leaders:",
+    "  - Georges Elhedery (Group CEO, HSBC): The partnership advances HSBC’s technology strategy, equips colleagues with innovative tools to simplify tasks and focus on customer delivery",
+    "  - Arthur Mensch (Co-Founder & CEO, Mistral AI): Proud of the long-term partnership; Mistral’s customisable enterprise-grade AI solutions will reinvent HSBC’s workflows/services with full data ownership, delivering AI-powered tools for employees and new banking services for global customers",
+    "HSBC key details:",
+    "  - Parent company: HSBC Holdings plc",
+    "  - Headquarters: London",
+    "  - Global presence: Offices in 57 countries and territories",
+    "  - Assets as of 30 September 2025: US$3,234bn",
+    "  - Status: One of the world’s largest banking and financial services organisations",
+    "Mistral AI key details:",
+    "  - Core focus: Pioneer in generative artificial intelligence",
+    "  - Mission: Democratise AI through high-performance, optimised, cutting-edge open-source models, products, solutions, and end-to-end infrastructure (Mistral Compute)",
+    "  - Headquarters: France",
+    "  - Organizational trait: Independent",
+    "  - Technology approach: Decentralised and transparent",
+    "  - Global presence: Strong footprint in the United States, United Kingdom, and Singapore"
 ]
     
     # Create a temporary text file with the sample documents

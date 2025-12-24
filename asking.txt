@@ -1,0 +1,52 @@
+D:\PythonProject\LangGraph\.venv\Scripts\python.exe D:\PythonProject\LangGraph\chroma_rag_demo.py
+Starting Chroma RAG Demo with Ollama and LangChain...
+Make sure Ollama is running with the required models (qwen3:8b, nomic-embed-text)...
+Loaded and split 4 document chunks
+Initializing embeddings with Ollama...
+Creating Chroma vector store...
+D:\PythonProject\LangGraph\chroma_rag_demo.py:88: LangChainDeprecationWarning: The class `OllamaEmbeddings` was deprecated in LangChain 0.3.1 and will be removed in 1.0.0. An updated version of the class exists in the `langchain-ollama package and should be used instead. To use it run `pip install -U `langchain-ollama` and import as `from `langchain_ollama import OllamaEmbeddings``.
+  embeddings = OllamaEmbeddings(
+Vector store created successfully
+Initializing Ollama LLM...
+
+RAG system is ready! You can now ask questions.
+Try asking questions related to LangChain, Chroma, Ollama, or RAG.
+Type 'quit' to exit.
+
+Enter your question: HSBC choose which company as its AI partner
+Answer: <think>
+Okay, the user is asking which company HSBC chose as its AI partner. Let me check the context provided.
+
+Looking through the context, the first line mentions HSBC and Mistral AI announcing a strategic partnership. The partnership details talk about Mistral AI's commercial models and collaboration on generative AI solutions. The key points mention Mistral AI's role in providing models and the collaboration focus. Also, the quotes from the leaders refer to Mistral AI as the partner.
+
+I need to confirm that there's no other company mentioned. The context only talks about Mistral AI. So the answer should be Mistral AI. The user wants a concise answer in three sentences max and to end with thanks. Let me structure that.
+</think>
+
+HSBC chose Mistral AI as its AI partner. The partnership focuses on developing generative AI solutions to enhance business efficiencies and customer services. Thanks for asking!
+Source documents: 3
+  Source 1: HSBC and Mistral AI announce a strategic partnership to accelerate generative AI adoption across the...
+  Source 2: HSBC key details:
+  - Parent company: HSBC Holdings plc
+  - Headquarters: London
+  - Global presence...
+  Source 3: - Improvements to credit and lending processes
+  - Enhancement of customer onboarding
+  - Strengthen...
+
+Enter your question: what is the advantage of Mistral AI , why not OpenAI
+Answer: <think>
+Okay, the user is asking why Mistral AI is advantageous over OpenAI. Let me check the context provided.
+
+The context mentions that Mistral AI focuses on democratizing AI through open-source models and has a decentralized, transparent approach. They also have a strong presence in the US, UK, and Singapore. HSBC is using Mistral's models for internal tools, which suggests they value Mistral's technology. However, the context doesn't mention OpenAI at all. Since the question compares Mistral to OpenAI, but the provided info only talks about Mistral's strengths, I need to stick to what's given. The answer should highlight Mistral's open-source and transparent approach, but since OpenAI isn't discussed, I can't directly compare. Wait, the user might be assuming OpenAI is a competitor, but the context doesn't provide info on OpenAI. So, the correct approach is to mention Mistral's advantages based on the context without mentioning OpenAI. The answer should be concise, three sentences max, and end with thanks. Let me structure that.
+</think>
+
+Mistral AI's advantage lies in its focus on open-source models, decentralized transparency, and strong global presence. Its collaboration with HSBC highlights expertise in foundational model development and self-hosted solutions. The context does not compare Mistral AI directly to OpenAI. Thanks for asking!
+Source documents: 3
+  Source 1: HSBC and Mistral AI announce a strategic partnership to accelerate generative AI adoption across the...
+  Source 2: HSBC key details:
+  - Parent company: HSBC Holdings plc
+  - Headquarters: London
+  - Global presence...
+  Source 3: HSBC’s AI strategy context: Continually assesses a wide range of large language models (LLMs) as par...
+
+Enter your question:
